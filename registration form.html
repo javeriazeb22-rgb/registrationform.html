@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Course Registration Form</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+        }
+        .form-container {
+            width: 400px;
+            margin: auto;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+        }
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px;
+            border: none;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Course Registration Form</h2>
+
+    <form>
+        <label>Full Name:</label>
+        <input type="text" required>
+
+        <label>Father Name:</label>
+        <input type="text" required>
+        
+        <label>Date of Birth:</label>
+        <input type="date" required>
+
+        <label>Email:</label>
+        <input type="email" required>
+
+        <label>Phone Number:</label>
+        <input type="tel" required>
+
+        <label>Course:</label>
+<select required>
+    <option value="">-- Select Course --</option>
+
+    <!-- Main option -->
+    <option value="Computer Course">Computer Course</option>
+
+    <!-- Sub-options -->
+    <option value="MS Word">-- MS Word</option>
+    <option value="MS Excel">-- MS Excel</option>
+    <option value="PowerPoint">-- PowerPoint</option>
+
+    <!-- Other courses -->
+    <option value="Canva">Canva</option>
+    <option value="Graphic Designing">Graphic Designing</option>
+</select>
+
+        <label>Gender:</label>
+        <select>
+            <option>Male</option>
+            <option>Female</option>
+        </select>
+
+        <label>Address:</label>
+        <input type="text">
+
+        <button type="submit">Register</button>
+    </form>
+</div>
+
+</body>
+</html>
